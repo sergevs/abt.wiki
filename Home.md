@@ -1,0 +1,5 @@
+### Advanced Build Tool ###
+Abt is the flexible shell script provides functionality to build packages from a version control system. Currently subversion is supported but any other can be easily integrated. The tool consist of the main script **abt** - the user interface and functions file which contains generic functions.
+
+Functions executed by stages step by step. The instructions to build package have to be located in the main project source tree, and for **redhat package manager**(rpm) located in *RPM/SPECS* directory, for **debian** in *debian* and have to contain a file(s) which describe instructions for a particular packaging system and optional **abt** control file which can contain additional required to build project instructions: as an instance a description of other modules/libraries which can be located in another version system 
+or abt functions used for build the project.
